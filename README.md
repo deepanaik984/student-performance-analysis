@@ -41,9 +41,17 @@ schools, mathematics course. The final grade (G3) is scored from 0 to 20.
 - A first-period grade below 10 was an early indicator: 34.2% of those students passed,
   compared with 92.3% of those who scored 10 or above.
 - The pass rate depends strongly on the pass mark chosen (about 82% at 8, 67% at 10, 41% at 12).
+- ### 1. Do students with more absences get lower final grades?
 - ![Absences vs final grade](chart_absences_vs_grade.png)
-  ![Study time](chart_study_time.png)
-  ![Past failures](chart_past_failures.png)
+- *Absences show a weak negative association with the final grade (correlation -0.21).*
+
+- ### 2. How does study time relate to the final grade?
+- ![Study time](chart_study_time.png)
+- *Average grade differs only slightly across study-time groups.*
+
+- ### 3. Do students with past failures perform worse?
+- ![Past failures](chart_past_failures.png)
+- *Average final grade falls from 11.94 with no past failures to 8.27 with three or more.*
 
 ## Limitations
 
