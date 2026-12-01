@@ -78,11 +78,12 @@ schools, mathematics course. The final grade (G3) is scored from 0 to 20.
 - chart_absences_vs_grade.png: scatter plot of absences vs final grade
 - chart_study_time.png: average final grade by study time
 - chart_past_failures.png: average final grade by past failures
+- requirements.txt: Python packages needed to run the notebook
 
 ## How to run
 
 ```bash
-pip install pandas matplotlib notebook
+pip install -r requirements.txt
 jupyter notebook student_performance_analysis_final.ipynb
 ```
 
