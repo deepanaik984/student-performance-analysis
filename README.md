@@ -1,7 +1,9 @@
 # Student Performance Analysis
 
 An analysis of secondary school student performance using the UCI Student Performance dataset,
-done in Python (pandas, Matplotlib) in a Jupyter notebook.
+done in Python (pandas, Matplotlib) in a Jupyter notebook. 
+
+**Summary:** Past failures are the strongest warning sign: average final grade falls from 11.94 to 8.27. A first-period grade below 10 flags at-risk students, as only 34.2% of them go on to pass.
 
 ## Dataset
 
@@ -52,6 +54,12 @@ schools, mathematics course. The final grade (G3) is scored from 0 to 20.
 ### 3. Do students with past failures perform worse?
   ![Past failures](chart_past_failures.png)
 *Average final grade falls from 11.94 with no past failures to 8.27 with three or more.*
+
+## Recommendations
+
+- Flag students with a first-period grade below 10 for early support.
+- Give extra help to students with two or more past failures.
+- Do not rely on study time alone to predict results.
 
 ## Limitations
 
