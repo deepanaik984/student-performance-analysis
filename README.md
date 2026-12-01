@@ -10,6 +10,8 @@ done in Python (pandas, Matplotlib) in a Jupyter notebook.
 UCI Student Performance (student-mat.csv): 395 secondary school students from two Portuguese
 schools, mathematics course. The final grade (G3) is scored from 0 to 20.
 
+**Tools:** Python, pandas, Matplotlib, Jupyter Notebook
+
 ## Questions answered
 
 1. Do students with more absences tend to get lower final grades?
@@ -73,11 +75,16 @@ schools, mathematics course. The final grade (G3) is scored from 0 to 20.
 
 - student_performance_analysis_final.ipynb: the analysis notebook
 - student-mat.csv: the dataset
+- chart_absences_vs_grade.png: scatter plot of absences vs final grade
+- chart_study_time.png: average final grade by study time
+- chart_past_failures.png: average final grade by past failures
 
 ## How to run
 
+```bash
 pip install pandas matplotlib notebook
 jupyter notebook student_performance_analysis_final.ipynb
+```
 
 Keep student-mat.csv in the same folder as the notebook. The file uses semicolons as
 separators, so it is loaded with sep=";".
